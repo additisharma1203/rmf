@@ -1,0 +1,144 @@
+{
+  "id": "hostApp",
+  "name": "hostApp",
+  "metaData": {
+    "name": "hostApp",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "host-app"
+    },
+    "remoteEntry": {
+      "name": "",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "hostApp",
+    "pluginVersion": "0.2.8",
+    "publicPath": "/"
+  },
+  "shared": [
+    {
+      "singleton": true,
+      "requiredVersion": "^1.18.1",
+      "shareScope": "default",
+      "name": "axios",
+      "version": "1.18.1",
+      "eager": false,
+      "id": "hostApp:axios",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "278.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "shareScope": "default",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "eager": false,
+      "id": "hostApp:react-dom",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js"
+          ],
+          "sync": [
+            "961.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^6.30.4",
+      "shareScope": "default",
+      "name": "react-router-dom",
+      "version": "6.30.4",
+      "eager": false,
+      "id": "hostApp:react-router-dom",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js",
+            "961.js"
+          ],
+          "sync": [
+            "648.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "shareScope": "default",
+      "name": "react",
+      "version": "18.3.1",
+      "eager": false,
+      "id": "hostApp:react",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "540.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    }
+  ],
+  "remotes": [
+    {
+      "alias": "employeeApp",
+      "consumingFederationContainerName": "hostApp",
+      "federationContainerName": "employeeApp",
+      "moduleName": "EmployeeApp",
+      "usedIn": [
+        "src/pages/EmployeePage.jsx"
+      ],
+      "entry": "http://localhost:3001/remoteEntry.js"
+    },
+    {
+      "alias": "productApp",
+      "consumingFederationContainerName": "hostApp",
+      "federationContainerName": "productApp",
+      "moduleName": "ProductApp",
+      "usedIn": [
+        "src/pages/ProductPage.jsx"
+      ],
+      "entry": "http://localhost:3002/remoteEntry.js"
+    }
+  ],
+  "exposes": []
+}

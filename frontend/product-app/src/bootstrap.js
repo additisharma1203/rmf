@@ -1,0 +1,18 @@
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import App from './App';
+
+const container = document.getElementById('root');
+const root = createRoot(container);
+
+root.render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <div style={{ padding: '1rem', backgroundColor: '#f1f5f9', borderBottom: '1px solid #cbd5e1' }}>
+        <strong>Product- Remote (Port 3002)</strong>
+      </div>
+      <App />
+    </BrowserRouter>
+  </React.StrictMode>
+);

@@ -1,0 +1,124 @@
+{
+  "id": "hostApp",
+  "name": "hostApp",
+  "metaData": {
+    "name": "hostApp",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "host-app"
+    },
+    "remoteEntry": {
+      "name": "",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "hostApp",
+    "pluginVersion": "0.2.8",
+    "publicPath": "/"
+  },
+  "shared": [
+    {
+      "id": "hostApp:axios",
+      "name": "axios",
+      "version": "1.18.1",
+      "singleton": true,
+      "requiredVersion": "^1.18.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "278.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "hostApp:react-dom",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js"
+          ],
+          "sync": [
+            "961.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "hostApp:react-router-dom",
+      "name": "react-router-dom",
+      "version": "6.30.4",
+      "singleton": true,
+      "requiredVersion": "^6.30.4",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js",
+            "961.js"
+          ],
+          "sync": [
+            "648.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "hostApp:react",
+      "name": "react",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "540.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "federationContainerName": "employeeApp",
+      "moduleName": "EmployeeApp",
+      "alias": "employeeApp",
+      "entry": "http://localhost:3001/remoteEntry.js"
+    },
+    {
+      "federationContainerName": "productApp",
+      "moduleName": "ProductApp",
+      "alias": "productApp",
+      "entry": "http://localhost:3002/remoteEntry.js"
+    }
+  ],
+  "exposes": []
+}

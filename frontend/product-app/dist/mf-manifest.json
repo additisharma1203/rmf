@@ -1,0 +1,135 @@
+{
+  "id": "productApp",
+  "name": "productApp",
+  "metaData": {
+    "name": "productApp",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "product-app"
+    },
+    "remoteEntry": {
+      "name": "remoteEntry.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "productApp",
+    "pluginVersion": "0.2.8",
+    "publicPath": "auto"
+  },
+  "shared": [
+    {
+      "id": "productApp:axios",
+      "name": "axios",
+      "version": "1.18.1",
+      "singleton": true,
+      "requiredVersion": "^1.18.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "278.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "productApp:react-dom",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js"
+          ],
+          "sync": [
+            "961.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "productApp:react-router-dom",
+      "name": "react-router-dom",
+      "version": "6.30.4",
+      "singleton": true,
+      "requiredVersion": "^6.30.4",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js",
+            "961.js"
+          ],
+          "sync": [
+            "648.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "productApp:react",
+      "name": "react",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "540.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    }
+  ],
+  "remotes": [],
+  "exposes": [
+    {
+      "id": "productApp:ProductApp",
+      "name": "ProductApp",
+      "assets": {
+        "js": {
+          "sync": [
+            "859.js",
+            "__federation_expose_ProductApp.js"
+          ],
+          "async": [
+            "540.js",
+            "648.js",
+            "278.js",
+            "961.js"
+          ]
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./ProductApp"
+    }
+  ]
+}

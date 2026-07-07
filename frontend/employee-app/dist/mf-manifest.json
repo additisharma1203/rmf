@@ -1,0 +1,135 @@
+{
+  "id": "employeeApp",
+  "name": "employeeApp",
+  "metaData": {
+    "name": "employeeApp",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "employee-app"
+    },
+    "remoteEntry": {
+      "name": "remoteEntry.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "employeeApp",
+    "pluginVersion": "0.2.8",
+    "publicPath": "auto"
+  },
+  "shared": [
+    {
+      "id": "employeeApp:axios",
+      "name": "axios",
+      "version": "1.18.1",
+      "singleton": true,
+      "requiredVersion": "^1.18.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "278.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "employeeApp:react-dom",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js"
+          ],
+          "sync": [
+            "961.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "employeeApp:react-router-dom",
+      "name": "react-router-dom",
+      "version": "6.30.4",
+      "singleton": true,
+      "requiredVersion": "^6.30.4",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js",
+            "961.js"
+          ],
+          "sync": [
+            "648.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    },
+    {
+      "id": "employeeApp:react",
+      "name": "react",
+      "version": "18.3.1",
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "540.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      }
+    }
+  ],
+  "remotes": [],
+  "exposes": [
+    {
+      "id": "employeeApp:EmployeeApp",
+      "name": "EmployeeApp",
+      "assets": {
+        "js": {
+          "sync": [
+            "31.js",
+            "__federation_expose_EmployeeApp.js"
+          ],
+          "async": [
+            "540.js",
+            "648.js",
+            "278.js",
+            "961.js"
+          ]
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "path": "./EmployeeApp"
+    }
+  ]
+}

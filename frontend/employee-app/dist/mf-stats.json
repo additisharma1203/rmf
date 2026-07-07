@@ -1,0 +1,156 @@
+{
+  "id": "employeeApp",
+  "name": "employeeApp",
+  "metaData": {
+    "name": "employeeApp",
+    "type": "app",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "employee-app"
+    },
+    "remoteEntry": {
+      "name": "remoteEntry.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "globalName": "employeeApp",
+    "pluginVersion": "0.2.8",
+    "publicPath": "auto"
+  },
+  "shared": [
+    {
+      "singleton": true,
+      "requiredVersion": "^1.18.1",
+      "shareScope": "default",
+      "name": "axios",
+      "version": "1.18.1",
+      "eager": false,
+      "id": "employeeApp:axios",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "278.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "shareScope": "default",
+      "name": "react-dom",
+      "version": "18.3.1",
+      "eager": false,
+      "id": "employeeApp:react-dom",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js"
+          ],
+          "sync": [
+            "961.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": []
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^6.30.4",
+      "shareScope": "default",
+      "name": "react-router-dom",
+      "version": "6.30.4",
+      "eager": false,
+      "id": "employeeApp:react-router-dom",
+      "assets": {
+        "js": {
+          "async": [
+            "540.js",
+            "961.js"
+          ],
+          "sync": [
+            "648.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": [
+        "./EmployeeApp"
+      ]
+    },
+    {
+      "singleton": true,
+      "requiredVersion": "^18.3.1",
+      "shareScope": "default",
+      "name": "react",
+      "version": "18.3.1",
+      "eager": false,
+      "id": "employeeApp:react",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": [
+            "540.js"
+          ]
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "usedIn": [
+        "./EmployeeApp"
+      ]
+    }
+  ],
+  "remotes": [],
+  "exposes": [
+    {
+      "path": "./EmployeeApp",
+      "id": "employeeApp:EmployeeApp",
+      "name": "EmployeeApp",
+      "requires": [
+        "react",
+        "react-router-dom"
+      ],
+      "file": "src\\App",
+      "assets": {
+        "js": {
+          "sync": [
+            "31.js",
+            "__federation_expose_EmployeeApp.js"
+          ],
+          "async": [
+            "540.js",
+            "648.js",
+            "278.js",
+            "961.js"
+          ]
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      }
+    }
+  ]
+}
